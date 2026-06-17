@@ -1,0 +1,82 @@
+
+* 2026
+** 2026-06 June
+*** [2026-06-15 Mon 23:34] Day 4
+Yeahhhh so today was another boring day at work, i'd say about my third one since arriving here. Sometimes it honestly just gets so hard to focus
+I had to do my whole meditation strat. Definitely worked but mannn am I conflicted. I'm finding that my productivity slowed down crazy now that I
+cold-turkeyed AI at work. The whole ordeal has been kinda stressfull since I'm struggling to even find out where to starti nthe codebase to begin
+solving my pretty difficult issue or implement not an easy feature. This whole thing has been kinda stressing me out but retail therapy kinda
+cured me.
+
+I got some new skincare adn restocked on some misc groceries and also finally catalogued how much I've spent since arriving here, quite a lot
+and it is WORRisome. So we're cutting back on spending AFTEWR today Lol. I got a burger and 20 dollar soba noodles today not very cost effective
+but I asked zach to get more treats like coconut water so hopefully that kinda cancels that concern out and I get good food and drink for
+no incurred cost bc the team can share it. In other news though I'm hoping to be finished with the ring changes tmr or have them in a working
+state so I can finally move on from that god forsaken sprint its taking years off of my life i swear.
+
+I weighed myself at the gym today with all my clotehs and shoes on and phone and wallet in hand after sweating through my clothes and weighed in
+at 232 which is sitll bad. I was 215 before coming to SF so need to like cut down on the snacking 100% and also unfortunately do cardio at the
+end of my workouts. That's going to suck I did it today and it's just as bad as I remembered not sure what I'll do but we'll figure something
+out.
+
+Only got like an hour of development today and didn't get to do RAII stuff like I liked to before, instead I spent the entire time debugging and
+figuring out why my indexing was broken just to find out the issue was my passing by reference instead of by value since you can't bind a
+temporary value to a non-const value if that makes sense like a reference for instance. The issue lies with the temporary value being mutable
+and since we can mutate the og object, though we have no stable og var attached, most equality operations and declarations like function calls
+or checks are actually illegal. As shown when my codeblock assert(test[0] == 3) was illegal because test[0] was actually apssed by reference and
+a temp value by extension. But yeah we fixed that, that kinda summs up today thanks for reading always. Hope to be back here tomrrow this is getting fun honestly
+
+*** [2026-06-14 Sun 23:44] Day 3
+Okay so today was honestly a doooozie. I felt very unproductive honestly and toward the end of the day when working on vecT I found myself
+severely lacking the motivation to continue working on the project. I always get this feeling before starting the work you know? Like my
+body is trying to convince itself that I don't want to do the work at all and this permeats through my very being. It takes quite a bit of
+willpower to just sit down at the desk let alone do the work with no distractions right.
+
+What I've found help me twice now and I think is going to be a staple now is this 10 minute ritual. I drop all forms of stimulation and
+isolate myself staring out a window into the distance or just staring at a wall. What I then do is just not think of anything or try not to
+for a few minutes and then I'll just take deep breaths and stare for those minutes thinking about nothing. I find its like a reset button for
+me; I'll just forget everything on my mind going in and come out anew right. And then after coming out I sit for another 5 minutes maybe and
+talk to myself about where I want to be in 10 years, then 5 years, then 1 year, and finally 6 months.
+
+I stop at 6 months arbitrarily as today, I went to 3 months and then next month and found its just not enough time for something pivotal to
+happen right so 6 months gives me enough time to really grind and move the needle. I then proceeded to do mainly research on my issue and
+reason about what might be going awry in my current implementation to be throwing a wrench into everything. The penultimate decision was to
+focus a bit more on RAII and object life cycle and that will continue onto tomorrow as I reevaluate my constructor. I'm glad I'm doing this
+honestly it really feels freeing and very grounding.
+
+But yeah it was quite a fun day outside of that, went to Daeho with Sara and Jennifer and Kushaan and got to hang with Rei in the morning too
+along with Tom and Julian. Quite a ncie life im setting myself up for right now just need to stay consistent and never falter. I'll see you
+tomorrow! Stay strong, and keep fighting haha.
+
+*** [2026-06-13 Sat 23:24] Day 2
+Yeah so today was a pretty chill day woke up and had those blessed overnight oats genuinely sooooo goodd bro like so good love those for sure. after had my egg whites and then a pretty good gym sesh. Followed immediately I scootered to meet pranavs friends from dtcc and they were pretty chill cool guys building some startup. Took them around casa mira and twas a good time. Then i sort of just rotted my afternoon away. Wanted to call Chloe but she was celebrating and having fun with her birthday with her fam they went out to eat it was nice i'm happy she had that and didn't have to work.
+
+Also Rei is in town and we were gonna hang tonight so i didn't eat Dinner but then turns out the rest we wanted to eat at closes at 10:30, conveniently the same time he said he wanted to meet so I just told him it was kinda cooked and i was starving and such we just kinda faded yeah. I ended up cooking dinner around 9:30 and burnt all my food LOL wasn't great but macros right lol. I think i definitely went over calories today like quite a bit unfortunately.
+
+But yeah once chloe went to sleep I ate dinner and what not and came upstairs to start working on vecT. It took me some time to start because i was a bit unmotivated so I sat and stared at the window with nothing with me and just htought where i want to be in like 10 years then 5 years then 1 year and yeah that really put things into perspective for me and solidified my current path and honestly embolstered the PhD path for me definitely want that.
+
+But yeah cool day I think, just salty about my dinner maybe and I miss Chloe too much, knicks won the nba finals today so that was kinda buns..
+
+vecT was good though, we rewrote the reserve function to instead of using std::allocator.allocate() I'm creating a new elem array essentially, memcpy elem into that new array and then freeing elem and setting elem equal to p, wait then i should like free p after too probably since i'm sure this leaves dangling pointers actually good idea..  Also did quite a bit of thinking about current shortcomings and think that my constructor heavilyyyy needs work like bad so i'm right now evaluating how I'd do that and still thinking on it, we need to properly construct and initialize whatever input we receive and also be able to just create an empty vector too right i'm not sure how we'll do it but I think I can just overload the constructor probably...
+
+Aside from that didn't do a ton of things on vecT I wrote like 13 lines of code total so not much at all like at all LOL but its chill right. Uhh yeah compounding gains ! need to be a bit more disciplined on snacking tho them chewy bars are evilllllllll man. Also gotta be sure to workout tmr probably before hanging with sara jennifer and kushaan. prob before dinna.
+
+Anyway yeah hopefulfor the future and i need to get on my codeforces and dsa grind bruh, need to work on this stuff outside of just the night for sure, take advantage of my weekend. Hopefully tomorrow i figure out my constructor and then can actually create cool stuff!
+
+*** [2026-06-12 Fri 23:50] Day 1
+Yeah so today was hackathon day at Mira, Julian and I sought out to work on a doom port to the glasses, though it failed miserably lol just kinda AI slop at some point..
+
+
+Yeah uh i dont know right now im thinking of tyring some sort of daily journal like this sort of like how Jia seed does it and this is the first note. todays goals are just kinda working on push back again and seeing if I can figure it out. Chloes birthday was today and I felt kinda bad because I went to eat with Julian at this brazilian spot that was kinda mid honestly and it was really expensive honestly so you'd think we'd sit to enjoy it a bit more but chloe's birthday was coming up in like 20 minutes so I rushed us out of there and called her on the walk home. Felt bad for Julian honestly but hopefully he's cool with it.
+
+Today was a really boring day at work but marked day 1 on mealprep which is really exciting, i'm really hopeful for my fitness goals this summer and want to shred down like crazy for the first time. IT's like you just have to show up and do the thing everyday and eventually it becomes really easy; at least this is my hope. We'll see if it comes true or not lol.
+
+I agreed to go get coffee with Pranav's friend around 2 which means i can't even sleep in that much i have to go to the gym in the morning so i can get back, eat lunch and go meet him for coffee. Hopefully its not too much time taken because I want to get some time to myself tomorrow, I've been missing time for myself recently.
+
+Been doing the crazy dopamine talking with myself again but this time at least i'm not talking about it with anyone. I'm just always in plan mode like an agent or something and it's so detrimental to me I just need to like do the thing and follow my heart, I do have a pretty good quoute that comes from ampcode (an agent i started using today as a byok, cloud-hosted alternative to my existing opencode harness):
+
+ "stop trying to make your public output “impressive” and make it evidence that you’re learning seriously. Keep a private messy log while you build; once a week, turn one real learning delta into a short blog note: what you tried, what you predicted, what broke, what changed in your understanding. Then post a few concrete snippets on X from that note so people can actually find you. Don’t publish raw notes, don’t start a giant content strategy, and don’t wait until the project feels advanced. A toy vector<T> is worth writing about if the post is really about object lifetime, allocation, benchmarks, or a wrong assumption you corrected. Your move is: build daily, log privately, publish one small honest artifact weekly, distribute it lightly on X."
+
+This quote comes from a conversation quoting "how to be a good researcher" from vivek on X. Vivek covers a lot of things like doing problems that interest you and not what you hear down the grapevine, be public with your thinking since thats infinitely more valuable than some result other researchers came to like 5 years ago; and never to undersell the classics. I think about this kinda thing a lot, what should I be doing right what should I be studying and working on to accomplish my goals. But at the end of the day all I have to do is pick up my keyboard and just do things, just produce produce produce. Me just doing that for 30 minutes a day eclipses any work i' could possibly get done cramming on a random weekend. So yeah, that's my mantra for this summer. Produce, produce, and when I'm tired, produce some more. Thanks for reading!
+
+*** 2026-06-16 Tuesday

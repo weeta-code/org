@@ -1,0 +1,13 @@
+* Inbox
+** [ ] Get on my codeforces grind again
+[[file:~/always-listening-g1/Firmware/Halo/metaglass-1565m_v3r9_Halo/mcu/project/ab156x/apps/bt_audio_common/src/bt_app_utility/bt_app_common_at_cmd.c::response.response_flag = ATCI_RESPONSE_FLAG_APPEND_OK;]]
+** [ ] scope out AIZO ring connection logic @priority(H) @started(06/15/2026)
+[[file:~/always-listening-g1/Firmware/Halo/metaglass-1565m_v3r9_Halo/mcu/middleware/meta_bounds/ring/src/meta_ring.c::token_cache_t *user_ring_get_ring_token_cache(void)]]
+** [ ] R&D Caine's BLE issue @priority(L)
+*** [ ] Try to repro
+*** [ ] Trace the code
+*** [ ] eliminate it at the source....
+** [ ] Work on Gestures sprint @priority(H)
+** [ ] Take over Julian's Battery sprint and optimization stuff @priority(M)
+** [ ] Work on personal blog, document recent learnings and what we've been up to with emacs @started(06/12/26)
+** [ ] Overhaul constructors and object lifecycle for vecT @priority(H) @started(06/15/2026)

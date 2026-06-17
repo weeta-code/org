@@ -1,0 +1,19 @@
+* always-listening-g1
+** Notes
+*** [2026-06-15 Mon 20:16] Overarching architecture doc for existing Ring->Glasses connection
+
+ [[file:~/always-listening-g1/Firmware/Halo/metaglass-1565m_v3r9_Halo/mcu/middleware/meta_bounds/ring/src/meta_ring.c::tl.type = PL_RING_INFO_DEV_VER;]]
+
+ Whole system begins in file:~/always-listening-g1/Firmware/Halo/metaglass-1565m_v3r9_Halo/mcu/project/ab156x/apps/dongle_ref_design/src/bt_app_utility/bt_app_common.c::bt_app_common_start_can()
+
+ This acts as the beginning of hte pipeline, upon calling this we stop the previous scan automagically. Along with that we enable a whole bunch of things really:
+        - le_scan_enable (low energy scan)
+        - filtration for duplicates
+        - le_scan_type (low energy scan type)
+                - chosen from : passive=0 or active=1
+        - we set our own address type used in scanning to a random address
+        - filter policy to accept all advertising packets
+        - Window we scan on is for 0x60 and interval is 0x80.
+        - Final step here is calling bt_gap_le_set_scan with the enable call and params we just setup.
+
+This function has one calling point in file:~/always-listening-g1/Firmware/Halo/metaglass-1565m_v3r9_Halo/mcu/project/ab156x/apps/bt_audio_common/src/bt_app_utility/bt_app_common_at_cmd.c::bt_app_common_start_scan();
